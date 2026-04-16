@@ -8,6 +8,7 @@
 ```
 git clone https://github.com/HEGATNB/Tip_kr.git
 ```
+### Перейдите в директорию проекта
 ### Установка зависимостей
 ```
 pip install -r requirements.txt
